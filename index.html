@@ -1,0 +1,1552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jackson Dwellings | Luxury Custom Homes in Macedon Ranges</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-black: #1a1a1a;
+            --primary-white: #ffffff;
+            --gold: #c9a96e;
+            --light-gold: #e8d9bb;
+            --gray-light: #f8f8f8;
+            --gray-medium: #e0e0e0;
+            --gray-dark: #5a5a5a;
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 15px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+            line-height: 1.7;
+            color: var(--primary-black);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1.5rem;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            letter-spacing: -0.5px;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background-color: var(--gold);
+        }
+
+        h3 {
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            color: var(--gray-dark);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+        .section-light {
+            background-color: var(--gray-light);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 0;
+            font-weight: 600;
+            text-decoration: none;
+            text-align: center;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background-color: var(--gold);
+            color: var(--primary-black);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--light-gold);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-black);
+            border: 2px solid var(--primary-black);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--primary-black);
+            color: var(--primary-white);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        /* Header & Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 20px 0;
+            transition: var(--transition);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        header.scrolled {
+            padding: 15px 0;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-black);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        .logo i {
+            margin-right: 8px;
+            font-size: 1.5rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav li {
+            margin-left: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--primary-black);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        nav a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--gold);
+            transition: var(--transition);
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        nav a:hover:after {
+            width: 100%;
+        }
+
+        .nav-cta {
+            margin-left: 40px;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--primary-black);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, rgba(26,26,26,0.8) 0%, rgba(26,26,26,0.4) 100%), url('https://images.unsplash.com/photo-1600585154340-6f2c0f0f2c5f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') no-repeat center center;
+            background-size: cover;
+            color: var(--primary-white);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, rgba(26,26,26,0.7) 0%, rgba(26,26,26,0.4) 50%, rgba(26,26,26,0.2) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 650px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero h1 {
+            color: var(--primary-white);
+            margin-bottom: 1.5rem;
+            font-size: 3.8rem;
+        }
+
+        .hero p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 3rem;
+        }
+
+        .hero .btn-primary {
+            background-color: var(--gold);
+            color: var(--primary-black);
+        }
+
+        .hero .btn-secondary {
+            border-color: var(--primary-white);
+            color: var(--primary-white);
+        }
+
+        .hero .btn-secondary:hover {
+            background-color: var(--primary-white);
+            color: var(--primary-black);
+        }
+
+        .trust-chips {
+            display: flex;
+            gap: 30px;
+        }
+
+        .trust-chip {
+            display: flex;
+            align-items: center;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .trust-chip i {
+            margin-right: 10px;
+            color: var(--gold);
+            font-size: 1.2rem;
+        }
+
+        /* The Plan Section */
+        .plan-section {
+            text-align: center;
+        }
+
+        .plan-cards {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 60px;
+            gap: 30px;
+        }
+
+        .plan-card {
+            flex: 1;
+            padding: 40px 30px;
+            background-color: var(--primary-white);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .plan-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background-color: var(--gold);
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: var(--transition);
+        }
+
+        .plan-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .plan-card:hover:before {
+            transform: scaleX(1);
+        }
+
+        .plan-card-icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--gray-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: var(--gold);
+            font-size: 1.8rem;
+        }
+
+        .plan-card h3 {
+            margin-bottom: 15px;
+        }
+
+        .plan-card p {
+            margin-bottom: 20px;
+        }
+
+        .plan-link {
+            display: inline-block;
+            margin-top: 50px;
+            color: var(--primary-black);
+            font-weight: 600;
+            text-decoration: none;
+            position: relative;
+        }
+
+        .plan-link:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: var(--gold);
+            transition: var(--transition);
+        }
+
+        .plan-link:hover {
+            color: var(--gold);
+        }
+
+        /* The Guide Section */
+        .guide-section {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .guide-content {
+            flex: 1;
+        }
+
+        .guide-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .guide-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .guide-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .micro-proof {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .proof-chip {
+            background-color: var(--gray-light);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* Stakes Section */
+        .stakes-section {
+            text-align: center;
+        }
+
+        .stakes-container {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 60px;
+            gap: 40px;
+        }
+
+        .stakes-column {
+            flex: 1;
+            padding: 40px;
+            background-color: var(--primary-white);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .stakes-column:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .stakes-column.negative h3 {
+            color: #d9534f;
+        }
+
+        .stakes-column.positive h3 {
+            color: var(--gold);
+        }
+
+        .stakes-column h3:after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .stakes-list {
+            list-style: none;
+            text-align: left;
+        }
+
+        .stakes-list li {
+            margin-bottom: 15px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .stakes-list li:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .stakes-column.negative .stakes-list li:before {
+            background-color: #d9534f;
+        }
+
+        .stakes-column.positive .stakes-list li:before {
+            background-color: var(--gold);
+        }
+
+        /* Featured Project */
+        .featured-project {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .project-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .project-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .project-image:hover img {
+            transform: scale(1.03);
+        }
+
+        .project-content {
+            flex: 1;
+        }
+
+        .project-stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .stat {
+            background-color: var(--gray-light);
+            padding: 15px 20px;
+            border-radius: 5px;
+            text-align: center;
+            flex: 1;
+            min-width: 120px;
+        }
+
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-black);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--gray-dark);
+        }
+
+        .project-quote {
+            background-color: var(--gray-light);
+            padding: 25px;
+            border-left: 4px solid var(--gold);
+            margin: 25px 0;
+            font-style: italic;
+        }
+
+        /* Projects Grid */
+        .projects-section {
+            text-align: center;
+        }
+
+        .projects-filters {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin: 40px 0;
+        }
+
+        .filter-btn {
+            background: none;
+            border: 2px solid var(--gray-medium);
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-family: 'Inter', sans-serif;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background-color: var(--primary-black);
+            border-color: var(--primary-black);
+            color: var(--primary-white);
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .project-card {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .project-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .project-info {
+            padding: 20px;
+            background-color: var(--primary-white);
+        }
+
+        .project-info h4 {
+            margin-bottom: 10px;
+        }
+
+        .project-meta {
+            display: flex;
+            justify-content: space-between;
+            color: var(--gray-dark);
+            font-size: 0.9rem;
+        }
+
+        /* Place Expertise */
+        .expertise-section {
+            text-align: center;
+        }
+
+        .location-pills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin: 40px 0;
+        }
+
+        .location-pill {
+            background-color: var(--gray-light);
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-weight: 500;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .location-pill:hover {
+            background-color: var(--gold);
+            color: var(--primary-black);
+        }
+
+        .expertise-images {
+            display: flex;
+            gap: 20px;
+            margin-top: 50px;
+        }
+
+        .expertise-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .expertise-image img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .expertise-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Videos Section */
+        .videos-section {
+            text-align: center;
+        }
+
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .video-card {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .video-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .video-thumbnail {
+            position: relative;
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .video-thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .video-play {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-black);
+            font-size: 1.5rem;
+            transition: var(--transition);
+        }
+
+        .video-card:hover .video-play {
+            background-color: var(--gold);
+            color: var(--primary-white);
+        }
+
+        .video-info {
+            padding: 20px;
+            background-color: var(--primary-white);
+        }
+
+        /* Resources Hub */
+        .resources-section {
+            text-align: center;
+        }
+
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .resource-card {
+            background-color: var(--primary-white);
+            padding: 30px 20px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .resource-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .resource-icon {
+            width: 60px;
+            height: 60px;
+            background-color: var(--gray-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: var(--gold);
+            font-size: 1.5rem;
+        }
+
+        .resource-card h4 {
+            margin-bottom: 15px;
+        }
+
+        .resource-card p {
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+
+        /* Testimonials */
+        .testimonials-section {
+            text-align: center;
+        }
+
+        .testimonials-container {
+            display: flex;
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .testimonial {
+            flex: 1;
+            background-color: var(--primary-white);
+            padding: 40px 30px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .testimonial:before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            left: 30px;
+            font-size: 4rem;
+            color: var(--gold);
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+
+        .testimonial p {
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--primary-black);
+        }
+
+        .reviews-link {
+            display: inline-block;
+            margin-top: 40px;
+            color: var(--primary-black);
+            font-weight: 600;
+            text-decoration: none;
+            position: relative;
+        }
+
+        .reviews-link:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background-color: var(--gold);
+            transition: var(--transition);
+        }
+
+        .reviews-link:hover {
+            color: var(--gold);
+        }
+
+        /* Final CTA */
+        .final-cta {
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary-black) 0%, #2a2a2a 100%);
+            color: var(--primary-white);
+            padding: 100px 0;
+        }
+
+        .final-cta h2 {
+            color: var(--primary-white);
+        }
+
+        .final-cta h2:after {
+            background-color: var(--gold);
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .final-cta p {
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .final-cta-btns {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-black);
+            color: var(--primary-white);
+            padding: 80px 0 40px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 60px;
+        }
+
+        .footer-col {
+            flex: 1;
+        }
+
+        .footer-col h4 {
+            color: var(--primary-white);
+            margin-bottom: 25px;
+            font-size: 1.2rem;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-col a:hover {
+            color: var(--gold);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--primary-white);
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--gold);
+            color: var(--primary-black);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            h1 {
+                font-size: 3rem;
+            }
+            
+            h2 {
+                font-size: 2.2rem;
+            }
+            
+            .plan-cards, .stakes-container, .testimonials-container {
+                flex-direction: column;
+            }
+            
+            .projects-grid, .videos-grid, .resources-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .guide-section, .featured-project {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            nav {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background-color: var(--primary-white);
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+                padding: 20px;
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+            }
+            
+            nav.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            nav ul {
+                flex-direction: column;
+            }
+            
+            nav li {
+                margin: 0 0 15px 0;
+            }
+            
+            .nav-cta {
+                margin: 20px 0 0 0;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .trust-chips {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .projects-grid, .videos-grid, .resources-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-container {
+                flex-direction: column;
+                gap: 40px;
+            }
+            
+            .final-cta-btns {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            section {
+                padding: 70px 0;
+            }
+            
+            .hero {
+                height: 80vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo"><i class="fas fa-home"></i>Jackson<span>Dwellings</span></a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Custom Homes</a></li>
+                    <li><a href="#">Process</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">About</a></li>
+                    <li class="nav-cta"><a href="#" class="btn btn-primary">Book a Consult</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div style="text-align: center; margin-left: 25%;" class="container">
+            <div style="padding-top: 18%; padding-bottom: 10%;" class="hero-content">
+                <h1>Building a luxury custom home shouldn't feel risky</h1>
+                <p>Clarity on cost, timeline, craftsmanship for your Macedon Ranges home</p>
+                <div style="margin-left: 15%;" class="hero-btns">
+                    <a href="#" class="btn btn-primary">Book a Consult</a>
+                    <a href="#" class="btn btn-secondary">Download the Build Guide</a>
+                </div>
+                <div style="margin-left: 5%;" class="trust-chips">
+                    <div class="trust-chip">
+                        <i class="fas fa-home"></i>
+                        <span>100+ custom homes</span>
+                    </div>
+                    <div class="trust-chip">
+                        <i class="fas fa-calendar-check"></i>
+                        <span>On time and on budget</span>
+                    </div>
+                    <div class="trust-chip">
+                        <i class="fas fa-tools"></i>
+                        <span>Specialist trades</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Plan Section -->
+    <section class="plan-section section-light">
+        <div class="container">
+            <h2>The Plan — 3 Steps</h2>
+            <div class="plan-cards">
+                <div class="plan-card fade-in">
+                    <div class="plan-card-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Discover</h3>
+                    <p>Align brief, site, style, budget. Output: costed concept + band.</p>
+                </div>
+                <div class="plan-card fade-in">
+                    <div class="plan-card-icon">
+                        <i class="fas fa-pencil-ruler"></i>
+                    </div>
+                    <h3>Design</h3>
+                    <p>Lock drawings, selections, pricing. Output: itemised inclusions, finishes, programming.</p>
+                </div>
+                <div class="plan-card fade-in">
+                    <div class="plan-card-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>Build</h3>
+                    <p>Craftsmanship + weekly updates. Output: quality checks, on-time finish.</p>
+                </div>
+            </div>
+            <a href="#" class="plan-link">See the Process</a>
+        </div>
+    </section>
+
+    <!-- The Guide Section -->
+    <section class="guide-section">
+        <div class="container">
+            <div class="guide-content">
+                <h2>The Guide — Empathy + Authority</h2>
+                <p>A luxury build, guided by people who listen. Small, hands-on team. Documented selections. Close supervision. Specialist crews.</p>
+                <div class="micro-proof">
+                    <div class="proof-chip">Local MR specialists</div>
+                    <div class="proof-chip">Showroom & curated inclusions</div>
+                    <div class="proof-chip">15+ yrs experience</div>
+                </div>
+            </div>
+            <div class="guide-image fade-in">
+                <img src="https://images.unsplash.com/photo-1589156191108-c762ff4b96ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Emma & Cameron">
+            </div>
+        </div>
+    </section>
+
+    <!-- Stakes Section -->
+    <section class="stakes-section section-light">
+        <div class="container">
+            <h2>Stakes — Without a clear plan</h2>
+            <div class="stakes-container">
+                <div class="stakes-column negative fade-in">
+                    <h3>Without Jackson Dwellings</h3>
+                    <ul class="stakes-list">
+                        <li>Budget blowouts</li>
+                        <li>Timeline drift</li>
+                        <li>Decision fatigue</li>
+                        <li>Compromises on finish</li>
+                    </ul>
+                </div>
+                <div class="stakes-column positive fade-in">
+                    <h3>With Jackson Dwellings</h3>
+                    <ul class="stakes-list">
+                        <li>Cost clarity</li>
+                        <li>Predictable schedule</li>
+                        <li>Confident choices</li>
+                        <li>Craftsmanship you can feel every day</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Project -->
+    <section class="featured-project">
+        <div class="container">
+            <div class="project-image fade-in">
+                <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Casa Lauren, Trentham">
+            </div>
+            <div class="project-content">
+                <h2>Featured Project — What luxury looks like</h2>
+                <p><strong>Project: Casa Lauren, Trentham</strong></p>
+                <p>Wanted → Created (outcomes) - A seamless blend of modern luxury and natural surroundings, designed for family living and entertaining.</p>
+                <div class="project-stats">
+                    <div class="stat">
+                        <span class="stat-value">4</span>
+                        <span class="stat-label">Bedrooms</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">2</span>
+                        <span class="stat-label">Living Areas</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">10</span>
+                        <span class="stat-label">Month Build</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">$1.8-2.4m</span>
+                        <span class="stat-label">Budget</span>
+                    </div>
+                </div>
+                <div class="project-quote">
+                    "Clear decisions, no surprises. Jackson Dwellings made our dream home a reality with transparency and exceptional craftsmanship."
+                </div>
+                <a href="#" class="btn btn-primary">View case study</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-section section-light">
+        <div class="container">
+            <h2>Projects — Recent custom homes</h2>
+            <div class="projects-filters">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Gisborne</button>
+                <button class="filter-btn">Macedon</button>
+                <button class="filter-btn">Kyneton</button>
+                <button class="filter-btn">Woodend</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Modern Farmhouse">
+                    <div class="project-info">
+                        <h4>Modern Farmhouse</h4>
+                        <div class="project-meta">
+                            <span>Gisborne</span>
+                            <span>$1.6-2.1m</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Macedon Ranges Retreat">
+                    <div class="project-info">
+                        <h4>Macedon Ranges Retreat</h4>
+                        <div class="project-meta">
+                            <span>Macedon</span>
+                            <span>$2.2-2.8m</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card fade-in">
+                    <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Kyneton Contemporary">
+                    <div class="project-info">
+                        <h4>Kyneton Contemporary</h4>
+                        <div class="project-meta">
+                            <span>Kyneton</span>
+                            <span>$1.4-1.9m</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn btn-secondary">View all projects</a>
+        </div>
+    </section>
+
+    <!-- Place Expertise -->
+    <section class="expertise-section">
+        <div class="container">
+            <h2>Place Expertise — Macedon Ranges</h2>
+            <p>We understand the unique microclimates, soil types, and council requirements of the Macedon Ranges. Our expertise ensures your home is perfectly sited to maximize views, natural light, and energy efficiency.</p>
+            <div class="location-pills">
+                <div class="location-pill">Gisborne</div>
+                <div class="location-pill">Macedon</div>
+                <div class="location-pill">Kyneton</div>
+                <div class="location-pill">Woodend</div>
+                <div class="location-pill">Riddells Creek</div>
+                <div class="location-pill">Romsey</div>
+            </div>
+            <div class="expertise-images">
+                <div class="expertise-image fade-in">
+                    <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Macedon Ranges Landscape">
+                </div>
+                <div class="expertise-image fade-in">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Macedon Ranges Architecture">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Strip -->
+    <section class="videos-section section-light">
+        <div class="container">
+            <h2>Videos — See our process</h2>
+            <div class="videos-grid">
+                <div class="video-card fade-in">
+                    <div class="video-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Process in 90 seconds">
+                        <div class="video-play">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h4>Process in 90 seconds</h4>
+                    </div>
+                </div>
+                <div class="video-card fade-in">
+                    <div class="video-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1613545325278-f24b0cae1224?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Client story">
+                        <div class="video-play">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h4>Client story</h4>
+                    </div>
+                </div>
+                <div class="video-card fade-in">
+                    <div class="video-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Site walk-through">
+                        <div class="video-play">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h4>Site walk-through</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Hub -->
+    <section class="resources-section">
+        <div class="container">
+            <h2>Resources Hub — Build your knowledge</h2>
+            <div class="resources-grid">
+                <div class="resource-card fade-in">
+                    <div class="resource-icon">
+                        <i class="far fa-question-circle"></i>
+                    </div>
+                    <h4>FAQs</h4>
+                    <p>Common questions about custom home building answered.</p>
+                    <a href="#" class="btn btn-secondary">Read more</a>
+                </div>
+                <div class="resource-card fade-in">
+                    <div class="resource-icon">
+                        <i class="far fa-newspaper"></i>
+                    </div>
+                    <h4>Articles</h4>
+                    <p>Insights on design trends, materials, and building processes.</p>
+                    <a href="#" class="btn btn-secondary">Read more</a>
+                </div>
+                <div class="resource-card fade-in">
+                    <div class="resource-icon">
+                        <i class="far fa-file-pdf"></i>
+                    </div>
+                    <h4>Build Guide</h4>
+                    <p>Comprehensive guide to planning your luxury custom home.</p>
+                    <a href="#" class="btn btn-primary">Download</a>
+                </div>
+                <div class="resource-card fade-in">
+                    <div class="resource-icon">
+                        <i class="fas fa-house-damage"></i>
+                    </div>
+                    <h4>Knockdown Rebuild</h4>
+                    <p>Everything you need to know about knockdown rebuild projects.</p>
+                    <a href="#" class="btn btn-secondary">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section section-light">
+        <div class="container">
+            <h2>Testimonials — Client stories</h2>
+            <div class="testimonials-container">
+                <div class="testimonial fade-in">
+                    <p>"Working with Jackson Dwellings was a seamless experience from start to finish. Their attention to detail and commitment to quality is unmatched. Our home is everything we dreamed of and more."</p>
+                    <div class="testimonial-author">— Sarah & Michael, Gisborne</div>
+                </div>
+                <div class="testimonial fade-in">
+                    <p>"The transparency and communication throughout our build was exceptional. We always knew exactly where we stood with budget and timeline. Jackson Dwellings delivered on every promise."</p>
+                    <div class="testimonial-author">— James & Emma, Macedon</div>
+                </div>
+            </div>
+            <a href="#" class="reviews-link">Read more on Google Reviews</a>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Ready to build your luxury custom home?</h2>
+            <p>Book a consultation with our team to discuss your vision, budget, and timeline for your Macedon Ranges home.</p>
+            <div class="final-cta-btns">
+                <a href="#" class="btn btn-primary">Book a Consult</a>
+                <a style="color: white; border: 1px solid white;" href="#" class="btn btn-secondary">Connect with us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <a href="#" class="logo"><i class="fas fa-home"></i>Jackson<span>Dwellings</span></a>
+                    <p>Luxury custom home builders in the Macedon Ranges. Crafting homes with precision, transparency, and exceptional quality.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Custom Homes</a></li>
+                        <li><a href="#">Process</a></li>
+                        <li><a href="#">Projects</a></li>
+                        <li><a href="#">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Build Guide</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Articles</a></li>
+                        <li><a href="#">Knockdown Rebuild</a></li>
+                        <li><a href="#">Videos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Macedon Ranges, VIC</li>
+                        <li><i class="fas fa-phone"></i> (03) 5427 1234</li>
+                        <li><i class="fas fa-envelope"></i> hello@jacksondwellings.com.au</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Jackson Dwellings. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+            mobileMenuBtn.innerHTML = mainNav.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+
+        // Header scroll effect
+        const header = document.getElementById('header');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Fade in animation on scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const fadeInOnScroll = () => {
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('visible');
+                }
+            });
+        };
+        
+        window.addEventListener('scroll', fadeInOnScroll);
+        fadeInOnScroll(); // Check on load
+
+        // Project filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // Add active class to clicked button
+                btn.classList.add('active');
+                
+                // In a real implementation, this would filter the project grid
+                // For this demo, we'll just show a simple alert
+                alert(`Filtering projects by: ${btn.textContent}`);
+            });
+        });
+    </script>
+</body>
+</html>
